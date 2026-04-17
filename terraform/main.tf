@@ -38,10 +38,10 @@ resource "aws_security_group" "app_sg" {
   }
 }
 
-# r5.large = 2 vCPU, 16 GB RAM
+
 resource "aws_instance" "app_server" {
   ami                    = var.ami_id
-  instance_type          = "r5.large" # 16 GB RAM
+  instance_type          = "m6i.xlarge" 
   key_name               = var.key_name
   vpc_security_group_ids = [aws_security_group.app_sg.id]
 
