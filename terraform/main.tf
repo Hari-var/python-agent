@@ -99,7 +99,7 @@ resource "azurerm_linux_virtual_machine" "app_server" {
   name                = "${var.app_name}-vm"
   resource_group_name = azurerm_resource_group.rg.name
   location            = azurerm_resource_group.rg.location
-  size                = "Standard_D2s_v3"
+  size                = "Standard_D4_v5"
   admin_username      = "azureuser"
 
   network_interface_ids = [
